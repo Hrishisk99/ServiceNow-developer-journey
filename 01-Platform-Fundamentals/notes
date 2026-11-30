@@ -1,0 +1,36 @@
+
+# Introduction to ServiceNow
+
+## 1. What is ServiceNow?
+A cloud-based enterprise platform used to manage
+and automate business processes.
+
+## 2. Core terminology
+
+- Instance: Individual ServiceNow environment.
+- Application: Collection of functionality for a business purpose.
+- Table: Stores structured data.
+- Record: Individual entry in a table.
+- Field: Individual data element.
+- Form: Displays one record.
+- List: Displays multiple records.
+
+## 3. Example
+
+Business scenario: Employee reports a laptop issue.
+
+- Application: Incident Management
+- Table: Incident
+- Record: Individual reported incident
+- Fields: Number, Priority, State, Description
+- Form: Individual incident view
+- List: Multiple incidents
+
+## 4. Interview questions
+
+1. What is ServiceNow?
+2. What is an instance?
+3. What is a table?
+4. What is a record?
+5. What is the difference between a form and a list?
+6. What is an application in ServiceNow?
